@@ -3162,7 +3162,6 @@
             width: 100%;
             max-width: 100%;
             margin: 0 0 25px 0;
-            border-radius: 8px;
             overflow: hidden;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
             background-color: #0f172a;
@@ -4409,6 +4408,16 @@
                 font-size: 14.5px;
                 gap: 8px;
             }
+        }
+
+        /* Events 상세: 한 줄에 사진 1장일 때 크기 제한 */
+        .event-single-img {
+            width: 100%;
+            max-width: 600px;
+            max-height: 500px;
+            object-fit: contain;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            display: inline-block;
         }
     </style>
 </head>
@@ -7331,6 +7340,29 @@
                         </div>
 
                         <div class="story-grid">
+                            <div class="card story-card" data-seminar-category="Reading Group" onclick="showSeminarDetail(4)" style="cursor: pointer;">
+                                <div>
+                                    <div class="seminar-category">Reading Group</div>
+                                    <h3 class="seminar-title lang-ko">Reading Group: 커뮤니티의 구조적 특성과 이용자 행동</h3>
+                                    <h3 class="seminar-title lang-en">Reading Group: How Community Structures Shape
+                                        User Behavior</h3>
+                                    <p class="seminar-desc lang-ko">온라인 커뮤니티의 구조적·기술적 특성이 이용자의 상호작용과 선택 행동을 어떻게 형성하는가를
+                                        중심으로, 구성 요소의 조합으로 본 레딧 커뮤니티의 비시민성(incivility), 게시판형·채팅형 플랫폼의 기술적 특성과 공동체
+                                        응집성, 소셜 미디어 뉴스피드에서의 1·2차 선택적 노출에 관한 세 편의 연구를 검토하고 방법론적 시사점을 논의하였다.</p>
+                                    <p class="seminar-desc lang-en">Reviewing three studies on configurations of
+                                        community elements that foster incivility on Reddit, the effects of forum- versus
+                                        chat-based platform features on community cohesion, and first- and second-level
+                                        selective exposure in social media newsfeeds, to explore how the structural and
+                                        technical features of online communities shape user interaction and choice.</p>
+                                    <div class="keyword-container" style="margin-bottom: 12px;">
+                                        <div class="tag-list">
+                                            <span class="tag-item">Incivility</span>
+                                            <span class="tag-item">Community Cohesion</span>
+                                            <span class="tag-item">Selective Exposure</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                             <div class="card story-card" data-seminar-category="Reading Group" onclick="showSeminarDetail(3)" style="cursor: pointer;">
                                 <div>
                                     <div class="seminar-category">Reading Group</div>
@@ -9027,6 +9059,1074 @@
                             </div>
                         </div>
                     </div>
+                    <!-- Seminar Detail 4: Reading Group 4 -->
+                    <div id="seminar-detail-4" class="seminar-detail-content card"
+                        style="padding: 40px 45px; display: none;">
+                        <!-- 회색선 위 섹션 -->
+                        <div class="content-detail-header">
+                            <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">Reading
+                                Group</div>
+                            <h3
+                                style="font-size: 26px; color: #0f172a; font-weight: 800; margin-bottom: 20px; line-height: 1.4;">
+                                <span class="lang-ko">Reading Group: 커뮤니티의 구조적 특성과 이용자 행동</span>
+                                <span class="lang-en">Reading Group: How Community Structures Shape User
+                                    Behavior</span>
+                            </h3>
+
+                            <div
+                                style="display: flex; flex-direction: column; gap: 12px; background-color: #f8fafc; padding: 22px 25px; border-radius: 10px; border-left: 4px solid #265CD1;">
+                                <div style="font-size: 15px; color: #334155; line-height: 1.6;">
+                                    <strong style="color: #0f172a; display: inline-block; min-width: 90px;">
+                                        <span class="lang-ko">일시 :</span>
+                                        <span class="lang-en">Date :</span>
+                                    </strong>
+                                    <span class="lang-ko">2026.11.11. (수)</span>
+                                    <span class="lang-en">Wednesday, November 11, 2026</span>
+                                </div>
+                                <div style="font-size: 15px; color: #334155; line-height: 1.6; display: flex;">
+                                    <strong style="color: #0f172a; flex-shrink: 0; width: 90px;">
+                                        <span class="lang-ko">요약 :</span>
+                                        <span class="lang-en">Summary :</span>
+                                    </strong>
+                                    <span>
+                                        <span class="lang-ko">온라인 커뮤니티의 "구조적·기술적 특성이 이용자의 상호작용과 선택 행동을 어떻게
+                                            형성하는가"를 핵심 문제로 삼아, 퍼지셋 질적 비교분석(fsQCA)으로 레딧 커뮤니티 100곳에서 비시민성을 낳는
+                                            구성 요소의 조합을 규명한 연구, 게시판형·채팅형 정신건강 커뮤니티를 비교해 의사소통 속도와 수신 균등성이 공동체
+                                            응집성을 매개함을 밝힌 연구, 페이스북 뉴스피드를 재현한 온라인 실험으로 1차(피드 노출)·2차(클릭·체류) 선택적
+                                            노출의 동인을 분리한 연구 등 3편을 심도 있게 검토하고 연구 방법론적 시사점을 도출하였습니다.</span>
+                                        <span class="lang-en">Centered on how the structural and technical features
+                                            of online communities shape user interaction and choice, the group reviewed
+                                            three studies: a fuzzy-set QCA of 100 Reddit communities identifying
+                                            configurations of community elements that foster incivility, a comparison
+                                            of forum- and chat-based mental health communities showing that
+                                            communication speed and evenness of receiving messages mediate community
+                                            cohesion, and a newsfeed experiment separating the drivers of first-level
+                                            (feed attention) and second-level (click and reading) selective
+                                            exposure.</span>
+                                    </span>
+                                </div>
+                                <div style="font-size: 15px; color: #334155; line-height: 1.6;">
+                                    <strong style="color: #0f172a; display: inline-block; min-width: 90px;">
+                                        <span class="lang-ko">키워드 :</span>
+                                        <span class="lang-en">Keywords :</span>
+                                    </strong>
+                                    <span style="color: #265CD1; font-weight: 700;">#Incivility
+                                        &nbsp; #Community Cohesion &nbsp; #Selective Exposure</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 구분 회색선 -->
+                        <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 35px 0 30px 0;">
+
+                        <!-- 회색선 아래 섹션 -->
+                        <div class="seminar-discussion-section">
+                            <h4
+                                style="font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 25px; display: flex; align-items: center; gap: 10px;">
+                                <span
+                                    style="display: inline-block; width: 4px; height: 22px; background-color: #265CD1; border-radius: 2px;"></span>
+                                <span class="lang-ko">논문별 상세 논의 (Papers &amp; Discussion)</span>
+                                <span class="lang-en">Papers &amp; Discussion</span>
+                            </h4>
+
+                            <!-- Paper 1 -->
+                            <div
+                                style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px 28px; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.02);">
+                                <div
+                                    style="margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid #f1f5f9;">
+                                    <h5
+                                        style="font-size: 19px; font-weight: 700; color: #1e293b; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                        <span
+                                            style="background-color: #eff6ff; color: #265CD1; font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 20px; flex-shrink: 0;">PAPER
+                                            01</span>
+                                        <span>Defending your own or trolling the haters: A configurational approach to
+                                            incivility in online communities.</span>
+                                    </h5>
+                                    <p
+                                        style="font-size: 13.8px; color: #64748b; line-height: 1.6; margin: 0; padding-left: 2px;">
+                                        Meurer, M. M., Bucher, E., &amp; van Gils, S. (2025). Defending your own or
+                                        trolling the haters: A configurational approach to incivility in online
+                                        communities. MIS Quarterly, 49(2), 581-610.
+                                    </p>
+                                </div>
+
+                                <!-- 1-1 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 1-1. 논문 주제 및 선정 이유</span>
+                                        <span class="lang-en">• 1-1. Research Topic &amp; Selection Rationale</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        온라인 커뮤니티의 비시민성(incivility)을 활동량, 통제 수준 등 <strong>개별 요인의 효과</strong>로 설명해 온
+                                        기존 연구와 달리, 커뮤니티를 구성하는 여러 요소가 <strong>어떤 조합(configuration)으로 결합할 때</strong>
+                                        비시민성이 나타나는지를 규명한 연구이다. 저자들은 비시민성을 욕설·혐오 발언과 같은 노골적 형태뿐 아니라 조롱, 비꼬기,
+                                        수동공격적 발언, 깔보는 듯한 설명 등 <strong>미묘한 형태까지 포함</strong>하여 "모호한 의도로 대상을 직·간접적으로
+                                        해치며 존중의 규범을 위반하는 행동과 표현"으로 정의한다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        Whereas prior work explained incivility through the effects of isolated elements
+                                        such as activity or moderation, this study asks which
+                                        <strong>configurations</strong> of community elements jointly foster incivility.
+                                        Incivility is defined broadly—covering not only overt forms such as insults and
+                                        hate speech but also subtler ones such as mockery, sarcasm, passive-aggressive
+                                        remarks, and patronizing explanations—as behaviors that violate norms of
+                                        respectful communication with ambiguous intent to harm a target directly or
+                                        indirectly.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>핵심 연구 질문:</strong> 온라인 커뮤니티 구성 요소들의 서로 다른 조합은 어떻게 비시민성을
+                                            촉진하는가?</li>
+                                        <li><strong>선정 배경:</strong> 비시민성의 원인을 개별 변수가 아니라 <strong>요소 간 상호작용을 전제한
+                                                조합</strong>으로 분석하는 접근(fsQCA)과, 커뮤니티 수준 변수(주제 분산, 활동량 등)의 조작적 정의를
+                                            참고하기 위해 선정함.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Core Research Question:</strong> How do different configurations of
+                                            online community elements foster incivility?</li>
+                                        <li><strong>Selection Rationale:</strong> Selected for its configurational
+                                            approach (fsQCA), which presumes interactions among elements rather than
+                                            isolated effects, and for its operationalization of community-level variables
+                                            such as topic spread and activity.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 1-2 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 1-2. 분석 체계 및 자료: 사회기술 시스템과 fsQCA</span>
+                                        <span class="lang-en">• 1-2. Analytical Framework &amp; Data: Sociotechnical
+                                            Systems and fsQCA</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        어포던스 실현 모형(affordance actualization model; Dremel et al., 2020)을 바탕으로, 레딧을
+                                        <strong>기술 시스템</strong>, 각 서브레딧을 <strong>사회 시스템</strong>으로 보고 사회 시스템을 행위자 관련
+                                        요소(활동량·소속감)와 구조적 요소(규모·통제·주제 분산)로 구분하였다. 다양성을 고려해 층화 추출한 서브레딧 100곳에서
+                                        커뮤니티별 최근 게시글 2,000건과 댓글을 수집하여 약 430만 건(게시글 198,072건, 댓글 4,092,497건)의 게시물을
+                                        분석하였다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        Building on the affordance actualization model (Dremel et al., 2020), the authors
+                                        treat Reddit as the <strong>technical system</strong> and each subreddit as a
+                                        <strong>social system</strong> comprising actor-related elements (activity,
+                                        affiliation) and structural elements (size, control, topic spread). From 100
+                                        stratified-sampled subreddits, they collected the latest 2,000 submissions per
+                                        community with their comments—about 4.3 million posts (198,072 submissions and
+                                        4,092,497 comments).
+                                    </p>
+
+                                    <!-- Variables Grid -->
+                                    <div
+                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 14px;">
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #0284c7;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">행위자 관련 요소 (Actor-Related Elements)</span>
+                                                <span class="lang-en">Actor-Related Elements</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko"><strong>활동량</strong>:
+                                                게시글당 평균 댓글 수. <strong>소속감</strong>: LIWC-22 사전의 affiliation 범주로 대화 텍스트에서
+                                                측정.</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en"><strong>Activity</strong>:
+                                                average comments per submission. <strong>Affiliation</strong>: measured
+                                                from conversation text with the LIWC-22 affiliation category.</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #265CD1;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">구조적 요소 (Structural Elements)</span>
+                                                <span class="lang-en">Structural Elements</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko"><strong>규모</strong>:
+                                                2022년 11월 기준 구성원 수. <strong>통제</strong>: 모더레이터·봇에 의해 삭제된 게시물 비율.
+                                                <strong>주제 분산</strong>: 토픽 모델링 가중치로 각 대화가 커뮤니티 평균 대화에서 벗어난 정도.</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en"><strong>Size</strong>:
+                                                members as of November 2022. <strong>Control</strong>: share of posts
+                                                removed by moderators or bots. <strong>Topic spread</strong>: divergence of
+                                                each conversation from the community's average conversation, based on
+                                                topic-model weights.</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #7c3aed;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">비시민성 측정 및 fsQCA (Incivility &amp; fsQCA)</span>
+                                                <span class="lang-en">Incivility &amp; fsQCA</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko">기존 연구의 인간 코딩
+                                                게시물 21,954건으로 랜덤 포레스트 분류기를 학습(정확도 88.98%, F1 93.54%)해 커뮤니티 수준 비시민성
+                                                점수를 산출. 분포의 '굴곡(hiccups)'과 사례 검토로 세 저자가 독립적으로 보정(calibration)한 뒤
+                                                충분조건 분석(일관성 ≥ .85, PRI ≥ .80) 수행.</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en">A random forest
+                                                classifier trained on 21,954 human-coded posts (accuracy 88.98%, F1 93.54%)
+                                                produced community-level incivility scores. After independent calibration
+                                                by three authors using distribution "hiccups" and case review, sufficiency
+                                                analysis was run (consistency ≥ .85, PRI ≥ .80).</span>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        style="background-color: #f1f5f9; border-left: 4px solid #265CD1; padding: 12px 16px; border-radius: 6px; margin-top: 10px;">
+                                        <strong style="color: #0f172a; font-size: 14px;">
+                                            <span class="lang-ko">연구방법에 대한 평가 및 핵심 시사점 :</span>
+                                            <span class="lang-en">Methodological Assessment &amp; Core Insight :</span>
+                                        </strong>
+                                        <p style="font-size: 14px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-ko">
+                                            "비시민성은 하나의 원인이 아니라 요소들의 조합에서 나온다." 회귀분석처럼 개별 변수의 순효과를 추정하는 대신,
+                                            fsQCA로 결과에 이르는 <strong>복수의 경로(등결과성, equifinality)</strong>를 도출한 뒤 각 경로에 해당하는
+                                            실제 대화를 질적으로 읽어 이름을 붙이는 절차는, 양적 분석으로 프레임을 추출하고 데이터를 읽으며 이름을 붙이는 프레임
+                                            연구의 방식과 유사합니다.
+                                        </p>
+                                        <p style="font-size: 14.5px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-en">
+                                            "Incivility arises not from a single cause but from combinations of
+                                            elements." Instead of estimating net effects of variables as in regression,
+                                            the study derives <strong>multiple equifinal paths</strong> with fsQCA and
+                                            then names each path by qualitatively reading the conversations behind
+                                            it—much like frame analysis, where frames are extracted quantitatively and
+                                            labeled by reading the data.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- 1-3 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 1-3. 주요 결과: 두 가지 커뮤니티 유형과 다섯 가지 비시민적 어포던스</span>
+                                        <span class="lang-en">• 1-3. Findings: Two Community Types and Five Uncivil
+                                            Affordances</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-ko">
+                                        필요조건으로 확인된 단일 요소는 없었으며, 충분조건 분석 결과 다섯 개 경로(전체 일관성 .831, 전체 설명력 .603)가
+                                        도출되어 두 가지 커뮤니티 유형으로 묶였다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-en">
+                                        No single element was necessary; the sufficiency analysis yielded five paths
+                                        (overall consistency .831, coverage .603) grouped into two community types.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>응집형 커뮤니티(Close-knit) — 높은 활동량 + 강한 소속감:</strong>
+                                            <ul style="list-style-type: circle; padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 4px;">
+                                                <li><strong>1a. 비시민적 방어(Uncivil Defense):</strong> 통제가 약할 때, 구성원들이 스스로 규범의
+                                                    수호자가 되어 외부의 공격이나 이견을 비시민적으로 반박함. (예: r/progun에서 총기 규제 주장을 편
+                                                    인물·이용자를 "레임덕", "멍청이" 등으로 공격)</li>
+                                                <li><strong>1b. 비시민적 지지(Uncivil Support):</strong> 규모가 작을 때, 피해를 겪은 동료를
+                                                    위로·지지하는 과정에서 가해자나 외부 인물을 비난함. (예: r/breakingmom, r/raisedbyborderliners,
+                                                    r/royalsgossip)</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>분산형 커뮤니티(Scattered) — 높은 활동량 + 큰 규모:</strong>
+                                            <ul style="list-style-type: circle; padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 4px;">
+                                                <li><strong>2a. 비시민적 농담(Uncivil Bantering):</strong> 소속감이 약하고 통제가 강할 때, 노골적
+                                                    공격 대신 유머·비꼬기·조롱 형태의 가벼운 도발이 나타남. (예: r/therewasanattempt)</li>
+                                                <li><strong>2b. 비시민적 설명(Uncivil Explaining):</strong> 소속감이 약하고 주제가 좁을 때, 자칭
+                                                    전문가들이 우위를 다투며 상대를 깔보는 설명과 인신공격으로 치달음. (예: r/keto, r/technology)</li>
+                                                <li><strong>2c. 비시민적 야유(Uncivil Heckling):</strong> 통제가 약하고 주제가 좁을 때, 실질적
+                                                    논의 없이 짧은 욕설·조롱이 반복되며 소속을 과시함. (예: r/wallstreetbets)</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Close-knit Communities — high activity + strong affiliation:</strong>
+                                            <ul style="list-style-type: circle; padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 4px;">
+                                                <li><strong>1a. Uncivil Defense:</strong> With weak control, members act as
+                                                    self-appointed norm enforcers and attack outsiders or dissenters (e.g.,
+                                                    r/progun).</li>
+                                                <li><strong>1b. Uncivil Support:</strong> In small communities, members
+                                                    comfort peers by vilifying perceived perpetrators or outsiders (e.g.,
+                                                    r/breakingmom, r/raisedbyborderliners, r/royalsgossip).</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Scattered Communities — high activity + large size:</strong>
+                                            <ul style="list-style-type: circle; padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 4px;">
+                                                <li><strong>2a. Uncivil Bantering:</strong> With weak affiliation and strong
+                                                    control, incivility takes subtler forms such as sarcasm and mockery
+                                                    (e.g., r/therewasanattempt).</li>
+                                                <li><strong>2b. Uncivil Explaining:</strong> With weak affiliation and narrow
+                                                    topics, self-styled experts compete for dominance through condescension
+                                                    and personal attacks (e.g., r/keto, r/technology).</li>
+                                                <li><strong>2c. Uncivil Heckling:</strong> With weak control and narrow
+                                                    topics, threads devolve into short, repetitive insults that signal
+                                                    group membership (e.g., r/wallstreetbets).</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- 1-4 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 1-4. 결론 및 함의: '사회적 접착제'로서의 비시민성</span>
+                                        <span class="lang-en">• 1-4. Conclusion &amp; Implications: Incivility as Social
+                                            Glue</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li>비시민성은 트롤링·혐오 발언 같은 노골적 형태를 넘어 수동공격, 깔보는 설명, 조롱 등 <strong>미묘하고 간접적인
+                                                행동까지 포괄</strong>하는 다면적 현상임.</li>
+                                        <li>비시민성은 해로운 행동이지만, 커뮤니티를 방어하고 전문가와 초심자를 구분하며 동료를 지지하는 등 구성원 간 결속을
+                                            강화하는 <strong>'사회적 접착제(social glue)'</strong>로도 기능함.</li>
+                                        <li>같은 플랫폼(레딧) 안에서도 커뮤니티마다 참여 구조가 다르게 구성되므로, 플랫폼을 하나의 단일체로 보기보다
+                                            <strong>커뮤니티별 사회기술적 조합</strong>을 고려해야 함. 한 요소만 바뀌어도 결과가 달라질 수 있음.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li>Incivility is multifaceted, extending beyond trolling and hate speech to
+                                            <strong>subtle, indirect behaviors</strong> such as passive-aggression,
+                                            condescension, and mockery.</li>
+                                        <li>Though harmful, incivility also works as <strong>"social glue"</strong>—defending
+                                            the community, distinguishing experts from novices, and expressing solidarity
+                                            with peers.</li>
+                                        <li>Even on a single platform, participation architectures differ across
+                                            communities; platforms should be analyzed not as monoliths but as
+                                            <strong>community-specific sociotechnical configurations</strong>, where a
+                                            shift in one element can change outcomes.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 1-5 -->
+                                <div>
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 1-5. 논문을 통해 얻은 인사이트: 커뮤니티 내부의 시간적 주제 집중</span>
+                                        <span class="lang-en">• 1-5. Insights: Temporal Topic Concentration within a
+                                            Community</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>조합적 관점의 의의:</strong> 기존 연구가 "활동량이 많을수록", "유대감이 높을수록" 비시민성이
+                                            높다는 식으로 개별 요인을 다뤘다면, 이 연구는 <strong>상호작용을 전제하고</strong> 조합 단위로 원인을
+                                            설명한다는 점에서 의미가 있음.</li>
+                                        <li><strong>주제 분산의 시간적 변동:</strong> 이 연구에서 주제 분산은 서브레딧마다 사전에 정해진 고정값에
+                                            가깝지만, 국내 커뮤니티의 정치·시사 게시판처럼 큰 범주 아래에서 다양한 이야기가 오가는 공간에서는 <strong>특정
+                                                이슈가 터진 시점에 주제가 급격히 집중</strong>될 수 있음(예: 화제가 된 스포츠·e스포츠 경기 결과에 이용자가
+                                            몰리는 경우). 동일한 이용자 풀 안에서 주제 집중도가 높은 시기와 낮은 시기의 상호작용 양태를 비교하는 연구로 확장할
+                                            수 있음.</li>
+                                        <li><strong>조작적 정의의 참고점:</strong> LLM을 사용하지 않고 사전(LIWC) 기반 측정과 고전적 분류기만으로도
+                                            주제 분산·활동량·소속감 같은 커뮤니티 수준 변수를 구성해 분석할 수 있음을 보여, 변수 설계에 참고가 됨.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Value of the Configurational Lens:</strong> Unlike prior work treating
+                                            factors in isolation ("more activity, more incivility"), this study
+                                            <strong>presumes interaction</strong> and explains outcomes at the level of
+                                            combinations.</li>
+                                        <li><strong>Temporal Variation in Topic Spread:</strong> Here topic spread is
+                                            largely fixed per subreddit, but in Korean communities where a broad
+                                            politics/current-affairs board hosts diverse talk, <strong>topics can sharply
+                                                concentrate when an issue breaks</strong> (e.g., users flocking to discuss
+                                            a high-profile esports result). Comparing interaction patterns in high- versus
+                                            low-concentration periods within the same user pool is a promising
+                                            extension.</li>
+                                        <li><strong>Operationalization Reference:</strong> The study shows that
+                                            community-level variables such as topic spread, activity, and affiliation can
+                                            be built with dictionary-based measures (LIWC) and classical classifiers,
+                                            without LLMs.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Paper 2 -->
+                            <div
+                                style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px 28px; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.02);">
+                                <div
+                                    style="margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid #f1f5f9;">
+                                    <h5
+                                        style="font-size: 19px; font-weight: 700; color: #1e293b; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                        <span
+                                            style="background-color: #eff6ff; color: #265CD1; font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 20px; flex-shrink: 0;">PAPER
+                                            02</span>
+                                        <span>Technical features of asynchronous and synchronous community platforms and
+                                            their effects on community cohesion: A comparative study of forum-based and
+                                            chat-based online mental health communities.</span>
+                                    </h5>
+                                    <p
+                                        style="font-size: 13.8px; color: #64748b; line-height: 1.6; margin: 0; padding-left: 2px;">
+                                        Li, H., Kraut, R. E., &amp; Zhu, H. (2021). Technical features of asynchronous and
+                                        synchronous community platforms and their effects on community cohesion: A
+                                        comparative study of forum-based and chat-based online mental health
+                                        communities. Journal of Computer-Mediated Communication, 26(6), 403-421.
+                                    </p>
+                                </div>
+
+                                <!-- 2-1 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 2-1. 논문 주제 및 선정 이유</span>
+                                        <span class="lang-en">• 2-1. Research Topic &amp; Selection Rationale</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        치료가 필요한 사람과 실제 치료에 접근할 수 있는 사람 사이의 격차로 중국에서 온라인 정신건강 커뮤니티(OMHC)가
+                                        확산되는 가운데, 커뮤니티 <strong>플랫폼의 기술적 특성</strong>이 구성원 간 의사소통 패턴을 거쳐
+                                        <strong>공동체 응집성(community cohesion)</strong>에 어떤 영향을 미치는지 검토한 연구이다. 응집성이 높을수록
+                                        구성원들이 자기 이야기를 더 드러내고(self-disclosure) 사회적 지지를 주고받게 되므로, 응집성을 형성하는 요인을
+                                        밝히는 것이 중요하다고 본다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        Amid the spread of online mental health communities (OMHCs) in China driven by
+                                        the gap between people needing care and those with access to it, this study
+                                        examines how <strong>platform technical features</strong> shape communication
+                                        patterns and, in turn, <strong>community cohesion</strong>—a key precondition
+                                        for members' self-disclosure and exchange of social support.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>핵심 연구 질문:</strong> 비동시적·스레드형인 게시판 기반 커뮤니티와 동시적·시간순 배열인 채팅 기반
+                                            커뮤니티는 의사소통 속도, 의사소통 균등성, 참여자 수를 통해 공동체 응집성에 어떻게 다른 영향을 미치는가?</li>
+                                        <li><strong>선정 배경:</strong> <strong>게시판 기반과 채팅 기반
+                                                커뮤니티를 직접 비교</strong>하고 두 유형을 개념적으로 잘 정리한 연구로, 텍스트 유사성·언어 스타일
+                                            일치도·응답 속도 등 변수 측정을 참고하기 위해 선정함.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Core Research Question:</strong> How do asynchronous, threaded forums
+                                            and synchronous, sequential chat groups differently affect cohesion through
+                                            speed of communication, evenness of communication, and number of
+                                            participants?</li>
+                                        <li><strong>Selection Rationale:</strong> Selected as a study that
+                                            <strong>directly compares forum- and chat-based communities</strong> with a
+                                            clear conceptual distinction, and for its measures of text similarity,
+                                            language style matching, and response speed.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 2-2 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 2-2. 분석 체계 및 자료: 기술적 특성 → 의사소통 패턴 → 응집성</span>
+                                        <span class="lang-en">• 2-2. Analytical Framework &amp; Data: Technical Features →
+                                            Communication Patterns → Cohesion</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        '우울증, 불안장애, 양극성 장애, 섭식장애, 성격장애' 키워드로 게시판 플랫폼(바이두 티에바, 더우반 그룹)과 채팅
+                                        플랫폼(위챗, QQ)에서 각 10개씩, 총 40개 커뮤니티를 무작위 선정하고 4주간 자료를 수집하였다(게시판 4,423개
+                                        대화·30,787건 메시지, 채팅 7,561개 대화·169,680건 메시지, 고유 참여자 9,262명). 채팅 자료는 메시지 하나하나가
+                                        아니라, 훈련된 코더 4명이 수작업으로 <strong>주제 단위 대화 묶음</strong>을 만들고 각 메시지의 수신자를
+                                        식별하였다(Cohen's κ = .86, .93). 분석 단위는 커뮤니티-주(community-week)이며, 다층 매개
+                                        구조방정식(Stata gsem)을 적용하였다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        Using keywords for depression, anxiety, bipolar, eating, and personality
+                                        disorders, the authors randomly selected 10 communities each from two forum
+                                        platforms (Baidu Tieba, Douban Group) and two chat platforms (WeChat, QQ) and
+                                        collected four weeks of data (forums: 4,423 conversations, 30,787 messages;
+                                        chats: 7,561 conversations, 169,680 messages; 9,262 unique participants). For
+                                        chats, four trained coders manually grouped messages into <strong>topic-based
+                                            conversations</strong> and identified each message's addressee (Cohen's κ =
+                                        .86, .93). The unit of analysis was the community-week, analyzed with multilevel
+                                        mediation SEM (Stata gsem).
+                                    </p>
+
+                                    <!-- Variables Grid -->
+                                    <div
+                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 14px;">
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #0284c7;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">종속변수: 공동체 응집성 (Community Cohesion)</span>
+                                                <span class="lang-en">Dependent Variable: Community Cohesion</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko">다섯 지표의
+                                                평균(α = .86): ① 네트워크 밀도, ② 호혜성, ③ 텍스트 유사성(참여자 간 코사인 유사도), ④ 언어 스타일
+                                                일치도(LSM, 기능어 8개 범주 사용 유사성), ⑤ 유지율(전주 메시지 작성자 중 이번 주에도 작성한
+                                                비율).</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en">Average of five
+                                                indicators (α = .86): network density, reciprocity, text similarity
+                                                (cosine), language style matching (eight function-word categories), and
+                                                retention rate (share of last week's posters who posted again).</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #265CD1;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">매개변수: 시간적 패턴 (Speed of Communication)</span>
+                                                <span class="lang-en">Mediator: Speed of Communication</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko">대화 시작 메시지와
+                                                첫 응답 사이의 지연 시간, 그리고 모든 응답의 평균 지연 시간의 역수(로그 변환).</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en">Inverse of the lag
+                                                between an initiating message and its first reply and the average lag of
+                                                all replies (log-transformed).</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #7c3aed;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">매개변수: 구조적 패턴 (Evenness &amp; Participants)</span>
+                                                <span class="lang-en">Mediators: Evenness &amp; Participants</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko"><strong>발신·수신
+                                                    균등성</strong>: 참여자의 외향·내향 연결 정도(out/in-degree)의 지니계수를 1에서 뺀 값.
+                                                <strong>참여자 수</strong>: 한 주에 메시지를 한 번 이상 보낸 고유 참여자 수(로그 변환).</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en"><strong>Evenness of
+                                                    sending/receiving</strong>: one minus the Gini coefficient of
+                                                out-/in-degree. <strong>Number of participants</strong>: unique
+                                                participants posting at least once per week (log-transformed).</span>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        style="background-color: #f1f5f9; border-left: 4px solid #265CD1; padding: 12px 16px; border-radius: 6px; margin-top: 10px;">
+                                        <strong style="color: #0f172a; font-size: 14px;">
+                                            <span class="lang-ko">연구방법에 대한 평가 및 핵심 시사점 :</span>
+                                            <span class="lang-en">Methodological Assessment &amp; Core Insight :</span>
+                                        </strong>
+                                        <p style="font-size: 14px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-ko">
+                                            "얼마나 많은 사람이 말하느냐보다, 얼마나 빨리, 그리고 고르게 응답받느냐가 중요하다." 응답 관계가 암묵적인 채팅 자료를 대화·수신자 단위로 재구성함으로써, 게시판과 채팅이라는 이질적인 플랫폼을 동일한
+                                            네트워크·언어 지표로 비교 가능하게 만들었다는 점에서 의의가 있습니다.
+                                        </p>
+                                        <p style="font-size: 14.5px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-en">
+                                            "Being answered quickly and evenly matters more than how many people speak." By reconstructing chat logs, in which reply relations are only implicit, into conversation and addressee units, the study makes heterogeneous platforms like forums and chats comparable on the same network and linguistic indicators.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- 2-3 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 2-3. 주요 결과: 속도와 수신 균등성의 매개</span>
+                                        <span class="lang-en">• 2-3. Findings: Mediation by Speed and Evenness of
+                                            Receiving</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-ko">
+                                        채팅 기반 커뮤니티가 게시판 기반 커뮤니티보다 더 응집적이었으며(b = 1.631, p &lt; .001), 전체 효과의 약 65%가
+                                        의사소통 패턴을 통해 매개되었다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-en">
+                                        Chat-based communities were more cohesive than forums (b = 1.631, p &lt; .001),
+                                        with about 65% of the total effect mediated by communication patterns.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>의사소통 속도 (H1 지지):</strong> 채팅 기반 커뮤니티의 응답이 더 빨랐고(b = 1.822), 빠른 응답이
+                                            응집성을 높이는 경로가 유의함(간접효과 b = 0.646).</li>
+                                        <li><strong>수신 균등성 (H2b·H2d 지지):</strong> 채팅 기반 커뮤니티에서 응답이 소수에게 쏠리지 않고 고르게
+                                            돌아갔으며(b = 1.494), 이것이 응집성을 높임(간접효과 b = 0.395).</li>
+                                        <li><strong>발신 균등성 (예상과 반대):</strong> 오히려 게시판 기반 커뮤니티가 더 높았는데(b = −1.155), 한
+                                            번만 글을 쓴 참여자 비율이 게시판(79%)에서 채팅(47%)보다 훨씬 높아 균등성이 부풀려진 것으로 해석됨. 발신
+                                            균등성은 응집성과 관련이 없었음.</li>
+                                        <li><strong>참여자 수 (RQ):</strong> 두 유형 간 차이가 없었고 응집성에도 유의한 영향이 없었음.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Speed (H1 supported):</strong> Chats had faster responses (b = 1.822),
+                                            which increased cohesion (indirect b = 0.646).</li>
+                                        <li><strong>Evenness of Receiving (H2b, H2d supported):</strong> Replies were more
+                                            evenly distributed in chats (b = 1.494), fostering cohesion (indirect b =
+                                            0.395).</li>
+                                        <li><strong>Evenness of Sending (contrary to expectation):</strong> Higher in
+                                            forums (b = −1.155), likely inflated by one-time posters (79% in forums vs.
+                                            47% in chats); it was unrelated to cohesion.</li>
+                                        <li><strong>Number of Participants (RQ):</strong> No difference between platforms
+                                            and no significant effect on cohesion.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 2-4 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 2-4. 결론 및 함의: "응답받는 경험"의 중요성</span>
+                                        <span class="lang-en">• 2-4. Conclusion &amp; Implications: The Importance of Being
+                                            Answered</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li>메시지를 게시하는 것은 개인의 동기에 크게 좌우되는 반면, <strong>응답을 받는 것은 커뮤니티의 기술적 특성과
+                                                상호작용 과정</strong>에 따라 달라지는 변수임("더 많이 준다고 더 많이 받는 것은 아니다").</li>
+                                        <li>응답이 소수 구성원에게서 오더라도 다른 구성원들이 빠르게 반응해 주면 개인의 공동체 애착이 강화됨. 이는 온라인에서
+                                            무시당하는 경험이 소속감을 떨어뜨린다는 사이버 배척(Cyberostracism) 이론과도 맞닿음.</li>
+                                        <li>참여자 수는 정보의 양과 다양성을 늘리지만, 정보 중복과 과부하 문제로 응집성 형성에는 핵심적이지 않을 수 있음.
+                                            설계 측면에서는 스레드 시작자가 아닌 참여자의 가시성을 높이거나 게시판 안에 채팅 기능을 도입하는 방안을 제안함.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li>Posting is largely self-motivated, whereas <strong>getting a reply depends on
+                                                platform features and group interaction processes</strong> ("the more you
+                                            give does not always result in the more you get").</li>
+                                        <li>Prompt responses—even from a small segment of members—strengthen attachment,
+                                            echoing Cyberostracism theory that being ignored online erodes
+                                            belonging.</li>
+                                        <li>More participants add information volume and diversity but may not be
+                                            essential for cohesion due to redundancy and overload. Design implications
+                                            include raising the visibility of non-initiators and adding chat features to
+                                            forums.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 2-5 -->
+                                <div>
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 2-5. 논문을 통해 얻은 인사이트: 대화 세션 단위 분석으로의 확장</span>
+                                        <span class="lang-en">• 2-5. Insights: Extending to Session-Level Analysis</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>개념적 정리:</strong> 게시판(비동시성·스레드형)과 채팅(동시성·시간순 배열)의 기술적 차이를 명확히
+                                            정리해 주어, 채팅 기반 커뮤니티 연구의 이론적 출발점으로 참고할 수 있음.</li>
+                                        <li><strong>변인 측정:</strong> 의사소통 변인을 실제로 측정한 사례로, 연구 설계 단계에서 변수로서의 활용 가능성 포착.</li>
+                                        <li><strong>세션 단위 분석:</strong> 이 연구는 플랫폼 유형(게시판 vs. 채팅)을 커뮤니티 수준에서 비교했지만, 분석 단위를 개별 대화 세션으로 좁히면 이러한 기술적 특성 관련 변인이 대화 세션별로 어떻게 달라지는지를 측정하고, 그것이 이후 참여에 미치는 영향을 추가로 살펴볼 수 있음.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Conceptual Clarity:</strong> The clear contrast between forums
+                                            (asynchronous, threaded) and chats (synchronous, sequential) offers a
+                                            theoretical starting point for research on chat-based communities.</li>
+                                        <li><strong>Measurement Reference:</strong> Provides worked examples of measuring
+                                            text similarity, language style matching, and response latency, directly
+                                            informing operationalization.</li>
+                                        <li><strong>Session-Level Analysis:</strong> While this study compares platform types (forums vs. chats) at the community level, narrowing the unit of analysis to individual conversation sessions would allow researchers to measure how these technical-feature variables vary across sessions and to examine their effects on subsequent participation.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Paper 3 -->
+                            <div
+                                style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px 28px; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.02);">
+                                <div
+                                    style="margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid #f1f5f9;">
+                                    <h5
+                                        style="font-size: 19px; font-weight: 700; color: #1e293b; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                                        <span
+                                            style="background-color: #eff6ff; color: #265CD1; font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 20px; flex-shrink: 0;">PAPER
+                                            03</span>
+                                        <span>What affects first- and second-level selective exposure to journalistic
+                                            news? A social media online experiment.</span>
+                                    </h5>
+                                    <p
+                                        style="font-size: 13.8px; color: #64748b; line-height: 1.6; margin: 0; padding-left: 2px;">
+                                        Ohme, J., &amp; Mothes, C. (2020). What affects first- and second-level selective
+                                        exposure to journalistic news? A social media online experiment. Journalism
+                                        Studies, 21(9), 1220-1242.
+                                    </p>
+                                </div>
+
+                                <!-- 3-1 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 3-1. 논문 주제 및 선정 이유</span>
+                                        <span class="lang-en">• 3-1. Research Topic &amp; Selection Rationale</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        소셜 미디어에서 저널리즘 뉴스는 오락성·이용자 생성 콘텐츠와 끊임없이 경쟁한다. 이 연구는 뉴스피드에서의 선택을 두
+                                        단계로 나누어, 피드를 스크롤하다가 특정 게시물에 주의를 기울이는 <strong>1차 선택적 노출(first-level)</strong>과
+                                        게시물을 클릭해 원문에서 시간을 보내는 <strong>2차 선택적 노출(second-level)</strong>로 개념화하고, 각 단계에
+                                        정치적 관심과 사회적 지지 신호(social endorsements)가 어떻게 작용하는지 검토하였다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        On social media, journalistic news competes with entertainment and
+                                        user-generated content. This study distinguishes <strong>first-level selective
+                                            exposure</strong> (attending to a post while scrolling the feed) from
+                                        <strong>second-level selective exposure</strong> (clicking a post and spending
+                                        time with the linked content), and examines how political interest and social
+                                        endorsements operate at each level.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>핵심 연구 질문:</strong> 정치적 관심은 1차(피드 노출 시간)·2차(클릭, 체류 시간) 선택적 노출에
+                                            어떤 영향을 미치는가? 사회적 지지 신호의 효과는 뉴스와 오락 콘텐츠 간에 다른가? 개인 추천과 집계된 지표(조회
+                                            수·공유 수) 중 어느 쪽의 효과가 더 큰가?</li>
+                                        <li><strong>선정 배경:</strong> 이용자가 목록(피드)에 제시된 정보를 보고 실제로 클릭하는 과정을 다룬다는 점에서,
+                                            <strong>게시판 목록 정보와 조회 수(클릭)</strong>의 관계를 살펴보는 연구에 참고하기 위해 선정함.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>Core Research Questions:</strong> How does political interest affect
+                                            first-level (visibility time) and second-level (click, exposure time)
+                                            selective exposure? Do endorsement effects differ between news and
+                                            entertainment? Are aggregated or individual endorsements more
+                                            influential?</li>
+                                        <li><strong>Selection Rationale:</strong> Selected because it addresses how
+                                            information displayed in a list (feed) leads to actual clicks—relevant to
+                                            research on <strong>board listings and view counts</strong>.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 3-2 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 3-2. 연구 설계: NEO 프레임워크와 2×3×3 피험자 내 실험</span>
+                                        <span class="lang-en">• 3-2. Research Design: The NEO Framework and a 2×3×3
+                                            Within-Subjects Experiment</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-ko">
+                                        2017년 독일 연방선거 3주 전, 페이스북 뉴스피드를 최대한 유사하게 재현한 <strong>NEO(Newsfeed Exposure
+                                            Observer) 프레임워크</strong>로 온라인 실험을 진행하였다. 독일 상위 20개 페이스북 페이지가 당일 오전에
+                                        게시한 실제 게시물 100개를 무작위 순서로 제시하고, 참여자(N = 210)에게 평소처럼 2~10분간 자유롭게 피드를
+                                        둘러보게 했다. 게시물 100개 중 42개가 저널리즘 정치 뉴스로 코딩되었다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 10px;"
+                                        class="lang-en">
+                                        Three weeks before the 2017 German federal election, the authors ran an online
+                                        experiment using the <strong>Newsfeed Exposure Observer (NEO)</strong>
+                                        framework, which closely mimicked a Facebook newsfeed. Participants (N = 210)
+                                        freely browsed 100 real posts published that morning by the 20 most popular
+                                        German Facebook pages, shown in random order, for two to ten minutes; 42 posts
+                                        were coded as journalistic political news.
+                                    </p>
+
+                                    <!-- Variables Grid -->
+                                    <div
+                                        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 14px;">
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #0284c7;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">사회적 지지 신호 조작 (Endorsement Manipulation)</span>
+                                                <span class="lang-en">Endorsement Manipulation</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko">게시물마다 무작위로
+                                                ① 친구 추천(있음/없음), ② 반응(없음/좋아요만/실제 반응 이모티콘), ③ 통계(없음/조회 수/공유 수)를 조작한
+                                                2×3×3 피험자 내 설계.</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en">A 2×3×3
+                                                within-subjects design randomly varying (1) friend recommendation (yes/no),
+                                                (2) reactions (none/like-only/genuine), and (3) statistics
+                                                (none/views/shares) for each post.</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #265CD1;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">1차 노출 측정 (First-Level Measure)</span>
+                                                <span class="lang-en">First-Level Measure</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko">게시물 사진 중앙에
+                                                계측 지점을 두고 화면에 보인 시간(visibility time)을 측정. 50ms 이상 15초 미만인 경우만
+                                                분석(관측치 8,482건).</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en">Visibility time
+                                                tracked by a meter point at the center of each post's image; only 50 ms to
+                                                15 s included (8,482 observations).</span>
+                                        </div>
+                                        <div
+                                            style="background-color: #f8fafc; padding: 14px 16px; border-radius: 6px; border-left: 3px solid #7c3aed;">
+                                            <strong style="color: #0f172a; display: block; margin-bottom: 4px;">
+                                                <span class="lang-ko">2차 노출 측정 (Second-Level Measures)</span>
+                                                <span class="lang-en">Second-Level Measures</span>
+                                            </strong>
+                                            <span style="font-size: 13.5px; color: #475569;" class="lang-ko"><strong>클릭
+                                                    여부</strong>(0/1)와 원문 기사·영상에서의 <strong>체류 시간</strong>(2초 이상, 클릭된
+                                                405건). 참여자 내 반복 측정을 고려해 다층모형으로 분석.</span>
+                                            <span style="font-size: 14px; color: #475569;" class="lang-en"><strong>Click
+                                                    decision</strong> (0/1) and <strong>exposure time</strong> on the
+                                                linked content (≥ 2 s; 405 clicks), analyzed with multilevel models for
+                                                repeated measures.</span>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        style="background-color: #f1f5f9; border-left: 4px solid #265CD1; padding: 12px 16px; border-radius: 6px; margin-top: 10px;">
+                                        <strong style="color: #0f172a; font-size: 14px;">
+                                            <span class="lang-ko">연구방법에 대한 평가 및 핵심 시사점 :</span>
+                                            <span class="lang-en">Methodological Assessment &amp; Core Insight :</span>
+                                        </strong>
+                                        <p style="font-size: 14px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-ko">
+                                            "스크롤 중에 멈추는 것과 클릭하는 것은 서로 다른 선택이다." 실제 게시물과 끝없는 스크롤 환경을 재현해 생태학적
+                                            타당성을 높이고, 화면 노출 시간을 시선 추적의 대안 지표로 제안했다는 점에서 의의가 있습니다. 다만 노출 시간은 실제
+                                            주의의 근사치이며, 친구 추천에 실제 지인의 이름을 표시하지 않은 점은 한계로 제시됩니다.
+                                        </p>
+                                        <p style="font-size: 14.5px; color: #334155; margin-top: 4px; font-weight: 600;"
+                                            class="lang-en">
+                                            "Pausing while scrolling and clicking are distinct choices." Reproducing real
+                                            posts and an endless scroll raises ecological validity, and screen visibility
+                                            time is proposed as an alternative to eye tracking—though it only approximates
+                                            attention, and friend recommendations did not display real contacts' names.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <!-- 3-3 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 3-3. 주요 결과: 1차는 개인의 관심, 2차는 사회적 신호</span>
+                                        <span class="lang-en">• 3-3. Findings: Individual Interest at the First Level,
+                                            Social Cues at the Second</span>
+                                    </div>
+                                    <p style="font-size: 14.1px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-ko">
+                                        참여자는 피드에 보인 게시물 중 약 4%만 클릭하였으며, 두 단계의 선택을 이끄는 요인은 서로 달랐다.
+                                    </p>
+                                    <p style="font-size: 15px; color: #334155; line-height: 1.75; text-align: justify; margin-bottom: 8px;"
+                                        class="lang-en">
+                                        Participants clicked on only about 4% of visible posts, and different factors
+                                        drove each level of selection.
+                                    </p>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>1차 노출 — 정치적 관심:</strong> 정치적 관심이 높을수록 뉴스 게시물을 오락 게시물보다 더 오래
+                                            화면에 머물게 함(상호작용 b = 57.60, p &lt; .05).</li>
+                                        <li><strong>2차 노출(클릭) — 콘텐츠 유형과 통계 신호:</strong> 뉴스 게시물은 오락 게시물보다 더 자주
+                                            클릭되었으나(5.4% vs. 3.8%) 정치적 관심의 영향은 없었음. 대신 <strong>조회 수·공유 수 표시</strong>가
+                                            뉴스 게시물의 클릭 가능성을 유의하게 높임. 친구 추천과 반응 이모티콘은 효과가 없었음.</li>
+                                        <li><strong>2차 노출(체류 시간):</strong> 정치적 관심이 높을수록 오히려 원문 체류 시간이 짧았으며(모니터링 시민
+                                            성향), 사회적 지지 신호는 체류 시간에 영향을 주지 않음.</li>
+                                        <li><strong>가설 검증:</strong> 지지 신호의 존재만으로 노출이 늘어난다는 H1은 기각되었고, 효과는 뉴스 게시물의
+                                            클릭 단계에서만 나타남.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>First Level — Political Interest:</strong> Higher political interest
+                                            increased visibility time for news relative to entertainment posts
+                                            (interaction b = 57.60, p &lt; .05).</li>
+                                        <li><strong>Second Level (Click) — Content Type &amp; Statistics:</strong> News
+                                            posts were clicked more often (5.4% vs. 3.8%) regardless of political
+                                            interest; <strong>view and share counts</strong> significantly increased
+                                            clicks on news posts, while recommendations and reactions had no
+                                            effect.</li>
+                                        <li><strong>Second Level (Exposure Time):</strong> Higher political interest
+                                            predicted shorter exposure time, and endorsements had no effect.</li>
+                                        <li><strong>Hypothesis Test:</strong> H1 (endorsements alone increase exposure)
+                                            was rejected; effects emerged only for clicks on news posts.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 3-4 -->
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 15px; font-weight: 700; color: #29849C; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 3-4. 결론 및 함의: 모니터링 시민과 사회적 효용</span>
+                                        <span class="lang-en">• 3-4. Conclusion &amp; Implications: Monitorial Citizens and
+                                            Social Utility</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li>정치적 관심이 높은 이용자는 정치 게시물에서 멈추지만 더 많이 클릭하거나 오래 읽지는 않음. 이는
+                                            헤드라인·사진·요약 수준에서 정보를 훑는 <strong>모니터링 시민(monitorial citizen)</strong> 개념이 소셜
+                                            미디어에서도 유효함을 보여줌.</li>
+                                        <li>클릭 단계에서는 다른 이용자가 얼마나 보고 공유했는지라는 <strong>사회적 효용 신호</strong>가 개인 성향의 효과를
+                                            일정 부분 상쇄하며, 정치적 관심이 낮은 이용자도 뉴스를 선택하게 할 수 있음.</li>
+                                        <li>다만 이러한 긍정적 효과는 뉴스가 1차 단계에서 피드에 계속 노출될 때에만 유지될 수 있음.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li>Politically interested users pause at political posts but do not click or
+                                            read more—supporting the <strong>monitorial citizen</strong> idea of scanning
+                                            headlines, images, and teasers on social media.</li>
+                                        <li>At the click stage, <strong>social utility cues</strong>—how often others
+                                            viewed or shared a post—partly offset individual predispositions, drawing
+                                            even less interested users to news.</li>
+                                        <li>These benefits hold only if journalistic news remains visible in feeds at the
+                                            first level.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- 3-5 -->
+                                <div>
+                                    <div style="font-size: 15px; font-weight: 700; color: #265CD1; margin-bottom: 8px;">
+                                        <span class="lang-ko">• 3-5. 논문을 통해 얻은 인사이트: 게시판 목록에서의 노출 시간 측정</span>
+                                        <span class="lang-en">• 3-5. Insights: Measuring Exposure Time in Board
+                                            Listings</span>
+                                    </div>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-ko">
+                                        <li><strong>클릭으로서의 조회 수:</strong> 게시판의 조회 수는 목록에 제시된 정보(제목, 조회 수, 추천 수 등)를
+                                            보고 이용자가 게시물을 클릭한 결과라는 점에서, 이 연구의 2차 선택적 노출(클릭)과 대응됨. 목록 단계의 정보가
+                                            클릭에 영향을 줄 수 있다는 근거로 인용 가능함.</li>
+                                        <li><strong>관찰 자료의 한계:</strong> 실험과 달리 실제 커뮤니티 자료에서는 누가 클릭했는지, 각 게시물이 얼마
+                                            동안 노출되었는지를 직접 측정할 수 없음.</li>
+                                        <li><strong>'리젠 속도'를 활용한 노출 시간 대리 측정:</strong> 글 작성이 적은 낮 시간대와 몰리는 저녁
+                                            시간대에는 게시물이 다음 페이지로 밀려나는 속도가 다르므로, 노출 시간은 게시판의 리젠 속도에 반비례함. 예컨대 한
+                                            페이지에 10개 게시물이 표시된다면, 대상 게시물과 그 뒤 10번째 게시물의 작성 시각 차이로 <strong>1페이지 노출
+                                                시간</strong>을 계산하고, 게시물이 2페이지로 넘어간 이후 조회 수가 어떻게 달라지는지 살펴볼 수 있음.
+                                            이용자들이 밀린 글을 보기 위해 여러 페이지를 넘겨 본다는 점을 고려해 분석 범위를 3~6페이지까지 확장하는 방안도
+                                            논의됨.</li>
+                                    </ul>
+                                    <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 6px;"
+                                        class="lang-en">
+                                        <li><strong>View Counts as Clicks:</strong> Board view counts result from users
+                                            clicking after seeing list-level information (title, views,
+                                            recommendations), mirroring second-level exposure; the study can be cited as
+                                            evidence that list-level cues affect clicks.</li>
+                                        <li><strong>Limits of Observational Data:</strong> Unlike the experiment, real
+                                            community data cannot reveal who clicked or how long each post was
+                                            exposed.</li>
+                                        <li><strong>"Regen Speed" as an Exposure-Time Proxy:</strong> Posts are pushed off
+                                            the first page faster in busy evening hours than in quiet daytime hours, so
+                                            exposure time is inversely related to posting speed. If a page shows ten
+                                            posts, the time gap between a target post and the tenth post after it gives
+                                            its <strong>first-page exposure time</strong>, and changes in view counts
+                                            after it moves to page two can be examined. Extending the window to pages
+                                            three through six was also discussed, since users browse back through
+                                            several pages.</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- Section 4: Summary Table -->
+                            <div
+                                style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 25px 28px; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.02);">
+                                <h5
+                                    style="font-size: 19px; font-weight: 700; color: #1e293b; margin-bottom: 18px; padding-bottom: 10px; border-bottom: 2px solid #f1f5f9; display: flex; align-items: center; gap: 8px;">
+                                    <span
+                                        style="background-color: #eff6ff; color: #265CD1; font-size: 13px; font-weight: 800; padding: 3px 10px; border-radius: 20px;">SUMMARY</span>
+                                    <span class="lang-ko">세 논문 핵심 비교 정리</span>
+                                    <span class="lang-en">Summary Comparison of the Three Papers</span>
+                                </h5>
+
+                                <div class="rt-table-wrapper" style="margin: 10px 0;">
+                                    <table class="rt-data-table">
+                                        <thead>
+                                            <tr>
+                                                <th style="width: 18%;">
+                                                    <span class="lang-ko">구분</span>
+                                                    <span class="lang-en">Category</span>
+                                                </th>
+                                                <th style="width: 27%;">
+                                                    <span class="lang-ko">논문 1 (Meurer et al.)</span>
+                                                    <span class="lang-en">Paper 1 (Meurer et al.)</span>
+                                                </th>
+                                                <th style="width: 27%;">
+                                                    <span class="lang-ko">논문 2 (Li et al.)</span>
+                                                    <span class="lang-en">Paper 2 (Li et al.)</span>
+                                                </th>
+                                                <th style="width: 28%;">
+                                                    <span class="lang-ko">논문 3 (Ohme &amp; Mothes)</span>
+                                                    <span class="lang-en">Paper 3 (Ohme &amp; Mothes)</span>
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">발표 주제</span><span
+                                                            class="lang-en">Presentation Topic</span></strong></td>
+                                                <td><span class="lang-ko">비시민성을 낳는 커뮤니티 요소의 조합</span><span
+                                                        class="lang-en">Configurations of community elements fostering
+                                                        incivility</span></td>
+                                                <td><span class="lang-ko">플랫폼의 기술적 특성과 공동체 응집성</span><span
+                                                        class="lang-en">Platform technical features and community
+                                                        cohesion</span></td>
+                                                <td><span class="lang-ko">뉴스피드에서의 1·2차 선택적 노출</span><span
+                                                        class="lang-en">First- and second-level selective exposure in
+                                                        newsfeeds</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">연구 성격</span><span
+                                                            class="lang-en">Research Nature</span></strong></td>
+                                                <td><span class="lang-ko">레딧 게시물 기반 fsQCA 및 질적 해석</span><span
+                                                        class="lang-en">fsQCA with qualitative interpretation of Reddit
+                                                        posts</span></td>
+                                                <td><span class="lang-ko">게시판·채팅 커뮤니티 비교 다층 매개분석</span><span
+                                                        class="lang-en">Multilevel mediation comparing forums and
+                                                        chats</span></td>
+                                                <td><span class="lang-ko">뉴스피드 재현 온라인 실험(피험자 내 설계)</span><span
+                                                        class="lang-en">Within-subjects online newsfeed
+                                                        experiment</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">주요 분석 단위</span><span
+                                                            class="lang-en">Unit of Analysis</span></strong></td>
+                                                <td><span class="lang-ko">서브레딧(커뮤니티)</span><span
+                                                        class="lang-en">Subreddits (communities)</span></td>
+                                                <td><span class="lang-ko">커뮤니티-주</span><span
+                                                        class="lang-en">Community-weeks</span></td>
+                                                <td><span class="lang-ko">참여자별 게시물 노출</span><span
+                                                        class="lang-en">Post exposures nested in participants</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">핵심 개념</span><span class="lang-en">Key
+                                                            Concepts</span></strong></td>
+                                                <td><span class="lang-ko">비시민성, 디지털 어포던스, 사회기술 시스템, 등결과성</span><span
+                                                        class="lang-en">Incivility, digital affordances, sociotechnical
+                                                        systems, equifinality</span></td>
+                                                <td><span class="lang-ko">공동체 응집성, 의사소통 속도, 발신·수신 균등성</span><span
+                                                        class="lang-en">Community cohesion, speed, evenness of
+                                                        sending/receiving</span></td>
+                                                <td><span class="lang-ko">1·2차 선택적 노출, 정치적 관심, 사회적 지지 신호</span><span
+                                                        class="lang-en">First/second-level exposure, political interest,
+                                                        social endorsements</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">주요 관심</span><span
+                                                            class="lang-en">Primary Focus</span></strong></td>
+                                                <td><span class="lang-ko">어떤 요소의 조합이 비시민성을 낳는가</span><span
+                                                        class="lang-en">Which combinations of elements produce
+                                                        incivility</span></td>
+                                                <td><span class="lang-ko">어떤 기술적 특성이 응집성을 높이는가</span><span
+                                                        class="lang-en">Which technical features strengthen
+                                                        cohesion</span></td>
+                                                <td><span class="lang-ko">무엇이 주목과 클릭을 이끄는가</span><span
+                                                        class="lang-en">What drives attention and clicks</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong><span class="lang-ko">핵심 인사이트</span><span
+                                                            class="lang-en">Key Insight</span></strong></td>
+                                                <td><span class="lang-ko">비시민성은 단일 요인이 아닌 조합에서 나오며 '사회적 접착제'로도 기능</span><span
+                                                        class="lang-en">Incivility arises from combinations and can act
+                                                        as social glue</span></td>
+                                                <td><span class="lang-ko">참여자 수보다 빠르고 고르게 응답받는 경험이 응집성을 견인</span><span
+                                                        class="lang-en">Quick, even replies—not more participants—drive
+                                                        cohesion</span></td>
+                                                <td><span class="lang-ko">1차 노출은 개인 관심, 2차 클릭은 조회·공유 수 신호가 좌우</span><span
+                                                        class="lang-en">Interest drives attention; view/share cues drive
+                                                        clicks</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Section 5: Key Takeaways -->
+                            <div
+                                style="background-color: #f1f5f9; border-left: 5px solid #265CD1; border-radius: 8px; padding: 25px 30px; margin-top: 30px;">
+                                <h5 style="font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 12px;">
+                                    <span class="lang-ko">핵심 정리</span>
+                                    <span class="lang-en">Key Takeaways</span>
+                                </h5>
+                                <p style="font-size: 14.1px; color: #334155; line-height: 1.8; text-align: justify; margin-bottom: 10px;"
+                                    class="lang-ko">
+                                    이번 리딩그룹에서 검토한 세 연구는 각기 다른 분석 방법론과 이론적 틀을 취하고 있으나, 본질적으로 <strong>"온라인
+                                        커뮤니티의 구조적·기술적 특성은 이용자의 상호작용과 선택 행동을 어떻게 형성하는가"</strong>라는 공통된 문제의식으로
+                                    수렴됩니다.
+                                </p>
+                                <p style="font-size: 15px; color: #334155; line-height: 1.8; text-align: justify; margin-bottom: 10px;"
+                                    class="lang-en">
+                                    While spanning distinct methodologies and empirical contexts, the three studies
+                                    converge on a shared question: <strong>how the structural and technical features of
+                                        online communities shape users' interactions and choices</strong>.
+                                </p>
+                                <ul style="list-style-type: disc; padding-left: 20px; font-size: 14.1px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 8px;"
+                                    class="lang-ko">
+                                    <li><strong>조합으로 보는 비시민성:</strong> 활동량·소속감·규모·통제·주제 분산의 조합에 따라 방어, 지지, 농담, 설명,
+                                        야유라는 서로 다른 비시민적 어포던스가 나타남을 보여주어, 개별 요인 중심 접근의 한계를 지적하고 커뮤니티 내부의 시간적
+                                        변동(주제 집중)으로 확장할 가능성을 제시함.</li>
+                                    <li><strong>기술적 특성과 응집성:</strong> 채팅 기반 커뮤니티의 빠른 응답과 고른 수신이 공동체 응집성을 높인다는 점을
+                                        실증하여, 참여자 수보다 "응답받는 경험"이 결속의 핵심이며 대화 세션 단위 분석으로 확장할 수 있음을 시사함.</li>
+                                    <li><strong>노출과 클릭의 분리:</strong> 피드에서 멈추는 1차 노출과 클릭하는 2차 노출을 구분해 각각의 동인이 다름을
+                                        보여주어, 게시판의 조회 수를 클릭으로 해석하고 리젠 속도로 노출 시간을 대리 측정하는 연구 설계의 근거를 제공함.</li>
+                                </ul>
+                                <ul style="list-style-type: disc; padding-left: 20px; font-size: 15px; color: #334155; line-height: 1.75; display: flex; flex-direction: column; gap: 8px;"
+                                    class="lang-en">
+                                    <li><strong>Incivility as Configurations:</strong> Shows that combinations of
+                                        activity, affiliation, size, control, and topic spread yield distinct uncivil
+                                        affordances—defense, support, bantering, explaining, and heckling—challenging
+                                        single-factor approaches and pointing to within-community temporal variation
+                                        (topic concentration) as an extension.</li>
+                                    <li><strong>Technical Features and Cohesion:</strong> Demonstrates that faster and
+                                        more even replies in chat-based communities strengthen cohesion, suggesting that
+                                        being answered matters more than the number of participants, with session-level
+                                        analysis as a natural extension.</li>
+                                    <li><strong>Separating Exposure and Clicks:</strong> Distinguishes pausing in the
+                                        feed from clicking and shows different drivers at each level, grounding research
+                                        designs that treat board view counts as clicks and proxy exposure time with
+                                        posting speed.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Seminar Detail 3: Reading Group 3 -->
                     <div id="seminar-detail-3" class="seminar-detail-content card"
                         style="padding: 40px 45px; display: none;">
@@ -11697,6 +12797,12 @@
 
         const seminarDataList = [
             {
+                detailIdx: 4,
+                category: 'Reading Group',
+                title_ko: 'Reading Group: 커뮤니티의 구조적 특성과 이용자 행동',
+                title_en: 'Reading Group: How Community Structures Shape User Behavior'
+            },
+            {
                 detailIdx: 3,
                 category: 'Reading Group',
                 title_ko: 'Reading Group: 온라인 커뮤니티의 규범과 상호작용',
@@ -11826,6 +12932,124 @@ Link to related article : https://give.khu.ac.kr/bbs/board.php?bo_table=Photos_0
 
         const eventDataList = [
             {
+                title_ko: '2026 ACSPRI·ASNAC 공동 학술대회 참가: 네트워크 분석 방법론 워크숍 및 온라인 커뮤니티 연구 발표',
+                title_en: 'Participation in the 2026 ACSPRI–ASNAC Joint Conference: Network Methodology Workshops and Research Presentations on Online Communities',
+                body_ko: '디지털 큐레이션 랩의 주호준 박사과정생, 현경주 석사과정생, 최아영 석사과정생, 이성은 학부연구생이 호주 사회 네트워크 분석 학술대회(Australian Social Network Analysis Conference, ASNAC)와 공동 개최된 ACSPRI Social Science Methodology Conference에 참여하였다.',
+                body_en: 'Researchers from the Digital Curation Lab, including Ph.D. student Hojun Joo, master\'s students Kyungju Hyun and Ayoung Choi, and undergraduate researcher Seongeun Lee, participated in the ACSPRI Social Science Methodology Conference, held in conjunction with the Australian Social Network Analysis Conference (ASNAC).',
+                img: 'images/events_4_1.png',
+                images: [
+                    'images/events_4_1.png',
+                    'images/events_4_2.png',
+                    'images/events_4_3.png',
+                    'images/events_4_4.png'
+                ],
+                body_html_ko: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
+        
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_1.png" alt="ASNAC Event 1" class="event-single-img">
+                </div>
+    
+                <p style="margin-bottom: 20px;">디지털 큐레이션 랩의 주호준 박사과정생, 현경주 석사과정생, 최아영 석사과정생, 이성은 학부연구생이 
+                    호주 사회 네트워크 분석 학술대회(Australian Social Network Analysis Conference, ASNAC)와 공동 개최된 ACSPRI Social Science Methodology Conference에 참여하였다. 
+                    본 학술대회는 다양한 학문 분야의 연구자와 방법론 전문가들이 모여 사회과학 연구 방법론에 관한 지식과 경험을 공유하는 학술 행사이다. 특히 2026년에는 ASNAC과 공동으로 개최되어, 
+                    사회 네트워크 분석(Social Network Analysis, SNA)을 비롯한 다양한 연구 방법론을 분야 간에 공유하고 교류할 수 있는 기회를 제공하였다. 학술대회는 11월 24일부터 26일까지 호주 시드니대학교(University of Sydney)에서 개최되었다.</p>
+    
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_2.png" alt="ASNAC Event 2" class="event-single-img">
+                </div>
+
+                <p style="margin-bottom: 20px;">11월 24일, 학술대회 첫째 날에는 Dr. Mark Krivitsky가 진행한 “Exponential Random Graph Models (ERGMs) using Statnet” 워크숍에 참여하였다. 
+                    해당 워크숍에서는 R의 {ergm} 패키지를 활용하여 Exponential Random Graph Models(ERGM)을 분석하는 방법을 다루었다. ERGM의 기본 개념과 통계적 원리를 살펴보는 것부터 
+                    R을 활용한 실제 코딩 및 모형 구현까지 단계적으로 학습하며, 통계적 네트워크 분석 방법론에 대한 이해를 넓힐 수 있었다.</p>
+
+                <p style="margin-bottom: 20px;">11월 25일, 학술대회 둘째 날에는 Dr. Peng Wang이 진행한 “Multilevel Network Analysis using ERGM and MPNet” 세션에 참여하였다. 
+                    총 90분간 진행된 해당 세션에서는 MPNet 프로그램을 활용한 ERGM 분석 방법을 소개하였다. 특히 R을 이용한 코드 기반 분석과 달리 GUI(Graphical User Interface)를 통해 
+                    네트워크 모형을 설정하고 분석하는 과정을 살펴봄으로써, ERGM을 구현하는 다양한 접근 방식과 다층 네트워크 분석 방법에 대한 이해를 확장할 수 있었다.</p>
+                
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_3.png" alt="ASNAC Event 3" class="event-single-img">
+                </div>
+                
+                <p style="margin-bottom: 20px;">이 날 오후에는 주호준 박사과정생, 최아영 석사과정생, 이성은 학부연구생이 발표를 진행하였다. </p>
+                
+                <p style="margin-bottom: 20px;">주호준 박사과정생은 에펨코리아의 정치시사게시판 데이터를 바탕으로 SAOM을 활용하여 콜아웃 행위가 이용자들이 사이에서 어떻게 수행되는지, 
+                    그리고 콜아웃 행위를 통해 어떠한 관계적 이득을 얻는지 분석한 연구를 발표하였다.</p>
+
+                <p style="margin-bottom: 20px;">최아영 석사과정생은 카카오톡 오픈채팅방의 대화 데이터를 바탕으로, MR-QAP를 활용하여 채팅 기반 커뮤니티 환경에서 이용자들이 어떻게 
+                    대화 관계를 맺는지를 메시지 특성과 공동 참여 빈도를 중심으로 분석한 연구를 발표하였다.</p>
+
+                <p style="margin-bottom: 20px;">이성은 학부연구생은 에펨코리아의 정치시사게시판 데이터를 바탕으로, MR-QAP를 활용하여 익명의 온라인 커뮤니티에서의 게시글 특성에 따라서
+                     커뮤니티 상의 유력자들이 다른 영향력을 가질 수 있는지를 분석한 연구를 발표하였다.</p>
+
+                <p style="margin-bottom: 20px;">26일, 현경주 석사과정생은 MR-QAP를 활용하여 뉴스 품질 평가의 유사성이 기후 관련 감정, 기후 변화 지식, 정치적 요인의 유사성과 관련이 있는지, 
+                    그리고 이러한 연관성이 기후 변화 뉴스 프레임에 따라 어떻게 달라지는지를 발표하였다.</p>
+
+                <p style="margin-bottom: 20px;">각 발표 이후에는 연구원들의 발표 내용과 관련한 질의응답이 이어졌다. 연구별로 인상 깊었던 점과 보완이 필요한 부분에 대해 의견을 나누며, 
+                    각자의 연구를 다양한 관점에서 검토하고 향후 연구 방향과 방법론을 구체화하는 데 필요한 인사이트를 얻을 수 있었다.</p>
+
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_4.png" alt="ASNAC Event 4" class="event-single-img">
+                </div>
+                
+                <p style="margin-bottom: 20px;">25일 일정을 마무리 후에는 학회에 참여한 연구원들이 함께 식사하는 자리를 가졌다. 오랜 시간 준비해 온 학회 발표를 마무리한 만큼, 
+                    그동안의 준비 과정과 발표에 대한 소회를 나누고 각자의 연구와 관련한 질문 및 향후 연구 방향에 대해 자유롭게 의견을 교환하였다. 이를 통해 연구원 간 교류를 이어가고 
+                    서로의 연구에 대한 이해를 넓히는 시간을 가졌다.</p>
+    </div>`,
+                body_html_en: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
+                
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_1.png" alt="ASNAC Event 1" class="event-single-img">
+                </div>
+    
+                <p style="margin-bottom: 20px;">Researchers from the Digital Curation Lab, including Ph.D. student Hojun Joo, master's students Kyungju Hyun and Ayoung Choi, 
+                    and undergraduate researcher Seongeun Lee, participated in the ACSPRI Social Science Methodology Conference, held in conjunction with 
+                    the Australian Social Network Analysis Conference (ASNAC). The conference brings together researchers and methodology experts from diverse academic disciplines 
+                    to exchange knowledge and experiences in social science research methodologies. In 2026, the joint organization of ACSPRI and ASNAC provided an opportunity 
+                    for participants to share and exchange methodological knowledge across disciplines, including Social Network Analysis (SNA). The conference was held at the University of Sydney, Australia, from November 24 to 26.</p>
+    
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_2.png" alt="ASNAC Event 2" class="event-single-img">
+                </div>
+
+                <p style="margin-bottom: 20px;">On November 24, the first day of the conference, the researchers attended a workshop titled “Exponential Random Graph Models (ERGMs) using Statnet,” 
+                    led by Dr. Mark Krivitsky. The workshop introduced methods for conducting Exponential Random Graph Models (ERGM) using R's {ergm} package. Covering the fundamental concepts 
+                    and statistical principles of ERGM, as well as practical coding and model implementation in R, the workshop provided an opportunity to develop a deeper understanding of statistical network modeling.</p>
+
+                <p style="margin-bottom: 20px;">On November 25, the second day of the conference, the researchers attended a session titled “Multilevel Network Analysis using ERGM and MPNet,” led by Dr. Peng Wang. 
+                    The 90-minute session introduced methods for conducting ERGM analysis using the MPNet software. In contrast to code-based analysis in R, the session demonstrated how to specify and analyze network models 
+                    through a Graphical User Interface (GUI), broadening the researchers' understanding of different approaches to ERGM implementation and multilevel network analysis.</p>
+                
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_3.png" alt="ASNAC Event 3" class="event-single-img">
+                </div>
+                
+                <p style="margin-bottom: 20px;">Later that afternoon, Ph.D. student Hojun Joo, master's student Ayoung Choi, and undergraduate researcher Seongeun Lee presented their respective research. </p>
+                
+                <p style="margin-bottom: 20px;">Hojun Joo presented a study based on data from the Politics and Current Affairs board of FMKorea, examining how call-out behaviors are enacted among users 
+                    and what relational benefits users gain through such behaviors. The study employed Stochastic Actor-Oriented Models (SAOM) to investigate these dynamics.</p>
+
+                <p style="margin-bottom: 20px;">Ayoung Choi presented a study analyzing how users establish conversational relationships in chat-based communities. Drawing on conversation data from KakaoTalk open chat rooms, 
+                    the study employed Multiple Regression Quadratic Assignment Procedure (MR-QAP) to examine the roles of message characteristics and shared participation frequency in shaping conversational ties.</p>
+
+                <p style="margin-bottom: 20px;">Seongeun Lee presented a study using data from the Politics and Current Affairs board of FMKorea, employing MR-QAP to examine whether prominent users in anonymous online communities
+                     exert different forms of influence depending on the characteristics of posts.</p>
+
+                <p style="margin-bottom: 20px;">On November 26, master's student Kyungju Hyun presented a study employing MR-QAP to examine whether similarities in news quality evaluations are associated with similarities 
+                    in climate-related emotions, climate change knowledge, and political factors. The study further investigated how these associations vary depending on the framing of climate change news.</p>
+
+                <p style="margin-bottom: 20px;">Following each presentation, question-and-answer sessions provided opportunities to discuss the research and exchange feedback. By sharing observations on the strengths 
+                    of each study and areas for further improvement, the researchers were able to examine their work from different perspectives and gain insights into potential research directions and methodological approaches.</p>
+
+                <div style="margin: 25px 0; text-align: center;">
+                <img src="images/events_4_4.png" alt="ASNAC Event 4" class="event-single-img">
+                </div>
+                
+                <p style="margin-bottom: 20px;">After the conference sessions on November 25, the participating researchers gathered for a group dinner. Having completed presentations that required considerable preparation, 
+                    they took the opportunity to reflect on their experiences and share their thoughts on the preparation process and presentations. They also exchanged questions and ideas regarding their respective research 
+                    and potential future directions. The gathering provided an opportunity to strengthen connections among the researchers and deepen their understanding of one another's work.</p>
+</div>`
+            },
+            {
                 title_ko: '「소셜데이터애널리틱스」 수업 GraphAI 배정민 박사 초청 특강',
                 title_en: 'Guest Lecture with Dr. Jeongmin Bae for the 「Social Data Analytics」Course',
                 body_ko: '지난 11월 16일, 디지털 큐레이션 랩 최수진 교수의 「소셜데이터애널리틱스」 수업에서 그래파이(GraphAI)의 배정민 박사가 초청 특강을 진행하였다. 이번 특강에서는 그래프 기술을 활용해 기업 데이터를 구조화하고 분석함으로써 기업의 특성에 최적화된 AI 인프라를 구축하는 방안을 GraphAI의 사례를 중심으로 소개하였다. ',
@@ -11837,13 +13061,13 @@ Link to related article : https://give.khu.ac.kr/bbs/board.php?bo_table=Photos_0
                 ],
                 body_html_ko: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
         <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_3_1.jpg" alt="Bea Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_3_1.jpg" alt="Bea Event 1" class="event-single-img">
     </div>
     
                     <p style="margin-bottom: 20px;">지난 11월 16일, 디지털 큐레이션 랩 최수진 교수의 「소셜데이터애널리틱스」 수업에서 그래파이(GraphAI)의 배정민 박사가 초청 특강을 진행하였다. 이번 특강에서는 그래프 기술을 활용해 기업 데이터를 구조화하고 분석함으로써 기업의 특성에 최적화된 AI 인프라를 구축하는 방안을 GraphAI의 사례를 중심으로 소개하였다. 특히 GraphRAG와 온톨로지를 활용하여 기업 데이터를 그래프 형태로 구조화하는 과정을 살펴보고, 이를 구현하는 데 필요한 핵심 기술과 접근 방법을 설명하였다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_3_2.jpg" alt="Bea Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_3_2.jpg" alt="Bea Event 2" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">디지털 큐레이션 랩에서는 주호준 박사과정생, 최아영 석사과정생, 이성은 학부연구생이 특강에 참석하였다. 이어진 Q&A에서는 학생들이 각자의 연구 분야에 그래프 분석을 접목할 수 있는 방안에 대해 질문하였으며, 배정민 박사는 각 연구 주제와 그래프 분석의 연계 가능성에 대해 구체적인 의견을 제시하였다. 이를 통해 학생들은 사회과학 연구에서 그래프 분석을 활용할 수 있는 방법론적 가능성을 탐색하는 기회를 가졌다.</p>
@@ -11852,13 +13076,13 @@ Link to related article : https://give.khu.ac.kr/bbs/board.php?bo_table=Photos_0
 </div>`,
                 body_html_en: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_3_1.jpg" alt="Bea Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_3_1.jpg" alt="Bea Event 1" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">On November 16, Dr. Jungmin Bae from GraphAI delivered a guest lecture in the “Social Data Analytics” course taught by Professor Sujin Choi of the Digital Curation Lab. The lecture introduced how graph technologies can be used to structure and analyze corporate data to build AI infrastructure tailored to the specific characteristics of individual organizations, drawing on practical cases from GraphAI. In particular, Dr. Bae presented the process of structuring corporate data into graphs using GraphRAG and ontologies, along with the key technologies and approaches required for implementation."</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_3_2.jpg" alt="Bea Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_3_2.jpg" alt="Bea Event 2" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">Hojun Joo, a Ph.D. student, Kyungju Choi, a master’s student, and Seongeun Lee, an undergraduate researcher from the Digital Curation Lab, attended the lecture. During the subsequent Q&A session, the students raised questions about how graph analysis could be incorporated into their respective research areas. Dr. Bae offered specific insights into the potential applications of graph analysis to their research topics. This provided the students with an opportunity to explore methodological possibilities for incorporating graph analysis into social science research.</p>
@@ -11882,56 +13106,56 @@ Link to related article : https://give.khu.ac.kr/bbs/board.php?bo_table=Photos_0
     <p style="margin-bottom: 20px;">디지털 큐레이션 랩의 최수진 교수가 진행하는 「AI와 큐레이션」 수업에서 5월 25일 로잔대학교(HEC Lausanne)의 Yash Raj Shrestha 교수가 특강을 진행하였다. 이번 특강은 프롬프트 엔지니어링과 에이전틱 AI 입문을 주제로, 생성형 AI가 자동화나 최종 결정보다는 아이디어 발상과 글 구조화처럼 사람의 판단을 보강하는 용도에 적합하다는 점을 짚었다. 이어 제로샷, 퓨샷, 사고의 연쇄(Chain-of-Thought) 등 대표적인 프롬프팅 기법과 프롬프트를 단계적으로 다듬는 방법을 실제 사례로 소개하였고, 도구를 활용해 환경과 상호작용하는 에이전틱 LM의 설계 패턴과 데이터 편향, 보안, 과도한 의존 같은 위험 요소도 함께 다루었다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_1.jpg" alt="Yash Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_1.jpg" alt="Yash Event 1" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">디지털 큐레이션 랩에서는 주호준 박사과정생, 현경주 석사과정생, 최아영 학부연구원이 특강에 참여하여, 생성형 AI를 효과적으로 활용하는 방법을 배우고, 연구와 실무에 적용할 수 있는 시사점을 얻는 시간을 가졌다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_2.jpg" alt="Yash Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_2.jpg" alt="Yash Event 2" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">특강이 끝난 후에는 Yash 교수님과 함께 간단한 티타임을 가졌다. 보다 편안한 분위기 속에서 강의 내용을 바탕으로 한층 더 자유롭게 논의할 수 있었다. 또한, Yash 교수님께서 한국을 방문하며 느낀 점과 같이 가벼운 담소를 나누며 서로를 알아가기도 했다. 이후 경희대학교 캠퍼스를 간단히 소개하며 함께 둘러보았는데, 학술적인 교류를 넘어 서로의 연구 환경과 일상에 대해서도 자연스럽게 대화할 수 있었던 뜻깊은 시간이었다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_3.jpg" alt="Yash Event 3" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_3.jpg" alt="Yash Event 3" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">이번 특강은 생성형 AI의 기본적인 활용을 넘어, 외부 환경과 상호작용하며 복잡한 과업을 수행하는 에이전틱 언어 모델의 설계과 활용 방안까지 폭넓게 이해할 수 있는 기회였다. 특히 인간과 AI가 서로의 강점을 활용해 아이디어를 생성하고 발전시키는 ‘Creative Together’ 프레임워크에 대한 논의는 향후 연구 방향에 큰 영감을 주었다. Yash 교수님과의 직접적인 교류를 통해 AI를 활용한 학술 연구의 새로운 가능성을 발견하고, 연구자로서의 시야를 넓히며 큰 동기부여를 얻을 수 있었다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_4.jpg" alt="Yash Event 4" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_4.jpg" alt="Yash Event 4" class="event-single-img">
     </div>
 </div>`,
                 body_html_en: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
     <p style="margin-bottom: 20px;">On May 25, Professor Yash Raj Shrestha from HEC Lausanne at the University of Lausanne delivered a guest lecture in the “AI and Curation” course taught by Professor Sujin Choi of the Digital Curation Lab. The lecture, titled “An Introduction to Prompt Engineering and Agentic AI,” explored how generative AI can be most effectively used to augment human judgment, particularly in tasks such as idea generation and organizing written content, rather than being relied upon for full automation or final decision-making. Professor Yash introduced representative prompting techniques, including zero-shot, few-shot, and Chain-of-Thought prompting, and demonstrated through practical examples how prompts can be iteratively refined. He also discussed design patterns for agentic language models (LMs) that interact with their environments through external tools, along with potential risks such as data bias, security concerns, and overreliance on AI."</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_1.jpg" alt="Yash Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_1.jpg" alt="Yash Event 1" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">Three members of the Digital Curation Lab—Ph.D. student Hojun Joo, master’s student Kyungju Hyun, and undergraduate researcher Ayoung Choi—participated in the guest lecture. The session provided an opportunity to learn effective ways of utilizing generative AI and to explore insights that could be applied to academic research and professional practice.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_2.jpg" alt="Yash Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_2.jpg" alt="Yash Event 2" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">Following the lecture, we had a informal tea time with Professor Yash. In a more relaxed setting, we were able to engage in further discussion based on the topics covered in the lecture. We also enjoyed informal conversations, including his impressions of Korea and his experiences during his visit, which allowed us to get to know one another better. Afterwards, we gave him a brief tour of the Kyung Hee University campus and explored the campus together. It was a meaningful opportunity to engage not only in academic exchange but also in informal conversations about each other’s research environments and everyday experiences.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_3.jpg" alt="Yash Event 3" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_3.jpg" alt="Yash Event 3" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">The guest lecture provided a valuable opportunity to gain a broader understanding of generative AI, extending beyond its basic applications to the design and practical use of agentic language models that interact with external environments and perform complex tasks. In particular, his discussion of the “Creative Together” framework, which emphasizes how humans and AI can leverage their respective strengths to generate and develop ideas together, provided valuable inspiration for future research. This interaction with Professor Yash allowed us to discover new possibilities for using AI in academic research, broaden our perspectives as researchers, and gain valuable motivation for future work.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_2_4.jpg" alt="Yash Event 4" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_2_4.jpg" alt="Yash Event 4" class="event-single-img">
     </div>
 </div>`
             },
             {
-                title_ko: '2025년 선벨트 학술대회 참가',
-                title_en: 'Participation in the 2025 Sunbelt Conference',
+                title_ko: '2025 INSNA Sunbelt 학술대회 참가: SAOM 기반 뉴스 이용자 네트워크 연구 발표',
+                title_en: 'Participation in the 2025 INSNA Sunbelt Conference: Presenting SAOM-Based Research on News User Networks',
                 body_ko: '디지털 큐레이션 랩의 최수진 교수와 주호준 박사과정생이 프랑스 파리에서 열리는 Sunbelt conference 2025에 참여하였다. 이 학술 대회는 International Network for Social Network Analysis (INSNA)의 대표적인 국제학술대회로, 다양한 학문 분야의 연구자들이 사회연결망의 이론과 분석 방법, 실증연구 성과를 공유하는 학술 교류의 장이다.',
                 body_en: 'Professor Sujin Choi and Ph.D. student Hojun Joo from the Digital Curation Lab attended the Sunbelt Conference 2025, held in Paris, France. Organized by the International Network for Social Network Analysis (INSNA), Sunbelt is a flagship international conference that brings together researchers across diverse disciplines to exchange theories, analytical methods, and empirical findings in social network analysis.',
                 img: 'images/events_1_1.png',
@@ -11949,77 +13173,71 @@ Link to related article : https://give.khu.ac.kr/bbs/board.php?bo_table=Photos_0
                 body_html_ko: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
     <p style="margin-bottom: 20px;">디지털 큐레이션 랩의 최수진 교수와 주호준 박사과정생이 프랑스 파리에서 열리는 Sunbelt conference 2025에 참여하였다. 이 학술 대회는 International Network for Social Network Analysis (INSNA)의 대표적인 국제학술대회로, 다양한 학문 분야의 연구자들이 사회연결망의 이론과 분석 방법, 실증연구 성과를 공유하는 학술 교류의 장이다. 제45회차를 맞이한 Sunbelt conference 2025는 ‘사회연결망, 메커니즘, 알고리즘(Social Networks, Mechanisms, and Algorithms)’을 주제로 2025년 6월 23일부터 29일까지 프랑스 파리에서 개최되었다.</p>
     
-    <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_1.png" alt="Sunbelt Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
-    </div>
-
-    <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_2.png" alt="Sunbelt Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
+        <img src="images/events_1_1.png" alt="Sunbelt Event 1" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_2.png" alt="Sunbelt Event 2" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">최수진 교수는 학술대회 3일차 ‘Opinion dynamics: from data to models and back 2’ 세션에서 디지털 뉴스 이용 로그와 설문자료를 바탕으로 확률적 행위자 지향 모형(SAOM)을 활용해, 개인화된 뉴스 이용 환경에서 이용자들이 공통의 이슈에 관심을 갖게 되는 과정을 분석한 연구를 발표하였다.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_3.jpg" alt="Sunbelt Event 3" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_1_3.jpg" alt="Sunbelt Event 3" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">주호준 박사과정생은 28일 ‘Networks, social resources and subjective well-being 2’ 세션에서 개인의 성격과 웰빙 추구 성향이 이용자 간 뉴스 소비 선택에 미치는 영향을 확률적 행위자 지향 모형(SAOM)으로 분석한 연구를 발표하였다. 발표에 참석한 이승윤 교수는 발표 방식과 연구 내용을 발전시킬 수 있도록 다양한 관점에서 피드백을 제공하였으며, 이를 통해 향후 연구의 보완 방향을 구체화할 수 있었다. 주호준 박사과정생은 첫 해외 학술대회 발표라는 점에서 감회가 남달랐으며, 연구 결과를 국제 학계와 공유하고 후속 연구의 방향을 모색할 수 있었던 뜻깊은 경험이었다고 전했다.</p>
     
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_4.png" alt="Sunbelt Presentation 1" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_5.png" alt="Sunbelt Presentation 2" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_4.png" alt="Sunbelt Presentation 1" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_5.png" alt="Sunbelt Presentation 2" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">아울러 주호준 박사과정생은 발표가 없는 날 설문조사를 활용한 사회연결망 데이터 수집 방법론 워크숍을 수강하며, 관계 데이터를 설문으로 수집할 때의 특성과 한계, 주요 유의사항을 배웠다. 또한 당초 수강할 예정이었던 행위자 기반 모형(ABM) 워크숍이 취소되면서 관련 발표 세션에 참석해 다양한 분야의 연구 사례를 접하였다. 특히 스몰월드(small-world) 네트워크를 다룬 ABM 연구의 발표자와 학술적 의견을 나누었으며, 학술대회가 끝난 뒤에도 해당 연구자의 연구를 찾아볼 만큼 인상 깊은 교류였다고 전했다.</p>
     
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_6.jpg" alt="Sunbelt Event 4" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_7.jpg" alt="Sunbelt Event 5" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_6.jpg" alt="Sunbelt Event 4" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_7.jpg" alt="Sunbelt Event 5" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">학술대회 일정을 모두 마친 뒤, 마지막 날에는 파리 시내를 둘러보며 여유로운 시간을 보냈다. 파리에도 파리바게트 매장이 있다는 이야기를 듣고 직접 찾아가 빵을 맛보았으나, 맛은 무난한 편이었다고 전했다. 대회 기간에는 주로 학회장으로 향하는 길에 바게트 샌드위치로 아침을 해결하고, 저녁에는 닭다리와 밥을 먹으며 하루를 마무리했다. 염소 우유에 시리얼을 곁들여 먹어보기도 했지만, 특유의 향과 맛은 입맛에 맞지 않았다고 덧붙였다. 낯선 도시에서 새로운 음식을 맛보고 일상을 보낸 경험도 학술 교류와 함께 이번 파리 방문의 추억으로 남았다고 전했다.</p>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_8.jpg" alt="Sunbelt Event 6" style="width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_9.jpg" alt="Sunbelt Event 7" style="width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_8.jpg" alt="Sunbelt Event 6" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_9.jpg" alt="Sunbelt Event 7" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 </div>`,
                 body_html_en: `<div style="line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; color: #334155; font-size: 15.5px; max-width: 850px; margin: 0 auto;">
     <p style="margin-bottom: 20px;">Professor Sujin Choi and Ph.D. student Hojun Joo from the Digital Curation Lab attended the Sunbelt Conference 2025, held in Paris, France. Organized by the International Network for Social Network Analysis (INSNA), Sunbelt is a flagship international conference that brings together researchers across diverse disciplines to exchange theories, analytical methods, and empirical findings in social network analysis. Celebrating its 45th anniversary, this year's conference was held from June 23 to 29, 2025, under the theme "Social Networks, Mechanisms, and Algorithms."</p>
     
-    <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_1.png" alt="Sunbelt Event 1" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
-    </div>
-
-    <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_2.png" alt="Sunbelt Event 2" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
+        <img src="images/events_1_1.png" alt="Sunbelt Event 1" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_2.png" alt="Sunbelt Event 2" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">On the third day of the conference, Professor Sujin Choi presented in the session titled "Opinion dynamics: from data to models and back 2." Utilizing digital news consumption logs and survey data, her study employed Stochastic Actor-Oriented Models (SAOM) to examine how users converge on shared public issues within personalized news environments.</p>
     
     <div style="margin: 25px 0; text-align: center;">
-        <img src="images/events_1_3.jpg" alt="Sunbelt Event 3" style="width: 100%; max-width: 850px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); display: inline-block;">
+        <img src="images/events_1_3.jpg" alt="Sunbelt Event 3" class="event-single-img">
     </div>
 
     <p style="margin-bottom: 20px;">On June 28, Ph.D. student Hojun Joo presented in the session "Networks, social resources and subjective well-being 2." His research utilized SAOM to analyze how individual personality traits and well-being orientations influence peer-to-peer news consumption choices. Professor Seung-Yoon Lee, who attended the presentation, provided insightful feedback from various perspectives on both presentation delivery and substantive research design, helping outline concrete directions for future refinement. Joo noted that presenting at an international conference abroad for the first time made the experience especially meaningful, serving as a valuable opportunity to share research findings with the global academic community and explore directions for follow-up studies.</p>
     
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_4.png" alt="Sunbelt Presentation 1" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_5.png" alt="Sunbelt Presentation 2" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_4.png" alt="Sunbelt Presentation 1" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_5.png" alt="Sunbelt Presentation 2" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">Outside of his presentation, Joo attended a workshop on survey-based social network data collection methodology, gaining insight into the characteristics, limitations, and key considerations of gathering relational data through surveys. Although an Agent-Based Modeling (ABM) workshop he had initially planned to attend was canceled, he instead joined related paper sessions to explore diverse interdisciplinary applications. In particular, he had engaging academic discussions with a presenter studying small-world networks through ABM. The discussion was particularly valuable, and he continued to explore the researcher's work even after the conference.</p>
     
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_6.jpg" alt="Sunbelt Event 4" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_7.jpg" alt="Sunbelt Event 5" style="width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_6.jpg" alt="Sunbelt Event 4" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_7.jpg" alt="Sunbelt Event 5" style="width: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 
     <p style="margin-bottom: 20px;">After wrapping up the academic schedule, he spent the final day taking in the sights around Paris. Having heard that Paris Baguette had opened locations in the city, he stopped by to try their pastries, although he found the pastries fairly average. During the conference, his daily routine typically began with a baguette sandwich on the way to the venue and ended with a dinner of chicken drumsticks and rice. He also tried having cereal with goat's milk, though its distinct aroma and flavor were not quite to his taste. Experiencing daily life and trying unfamiliar foods in a new city added fond and lasting memories to his academic journey in Paris.</p>
 
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 25px 0;">
-        <img src="images/events_1_8.jpg" alt="Sunbelt Event 6" style="width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
-        <img src="images/events_1_9.jpg" alt="Sunbelt Event 7" style="width: 100%; height: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_8.jpg" alt="Sunbelt Event 6" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
+        <img src="images/events_1_9.jpg" alt="Sunbelt Event 7" style="width: 100%; height: 100%; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); object-fit: cover;">
     </div>
 </div>`
             }
